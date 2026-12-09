@@ -1,0 +1,99 @@
+import "Variable.css";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fira Sans", sans-serif; 
+}
+
+/*Variable*/
+:root{
+  
+  /* Couleur*/
+  --couleur-principale:#1f2e4a;
+  --couleur-texte-clair:#f8f9fa;
+  --couleur-texte-principale: #0000;
+  --couleur-btn:#ff9b78;
+
+  /*Typographie*/
+
+  --size-h1: 3rem;
+  --size-h2: 2.5rem;
+  --size-h3: 2rem;
+  --size-texte-btn:1.5rem;
+  --size-body: 1rem;
+
+  /*Graisse*/
+
+  --texte-gras: 700;
+  --texte-semi-gras: 500;
+  --texte-normal:400;
+  
+/*border-radius*/
+  --border-radius: 20px;
+
+/* Hauteur ligne */
+--hauteur-titre: 1.2;
+--hauteur-texte:1.6;
+}
+
+
+body{
+  font-size: var(--size-body);
+  line-height: var(--hauteur-texte);
+  
+  h2{
+    font-size: var(--size-h2);
+    font-weight: var(--texte-gras);
+  }
+  h1{
+    font-size: var(--size-h1);
+    font-weight: var(--texte-gras);
+    padding-top: 150px;
+    
+  }
+}
+
+header{
+  background-color: var(--couleur-principale);
+  color: var(--couleur-texte-clair);
+  height: 700px;
+
+  & div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  }
+  
+   & button{
+     margin-left: 350px;
+     margin-top: 150px;
+   }
+
+  p{
+    padding-top: 50px;
+  }
+
+  
+}
+
+   button{
+     font-weight: var(--size-texte-btn);
+    background-color:var(--couleur-btn);
+    border-radius: var(--border-radius);
+    color: var(--couleur-texte-clair);
+    height: 60px;
+    width: 750px;
+    
+  } 
+
+
+.accroche{
+  background-color: var(--couleur-principale);
+  border-radius: var(--border-radius);
+  color: var(--couleur-texte-clair);
+  height: 350px;
+  margin: 150px;
+}  
