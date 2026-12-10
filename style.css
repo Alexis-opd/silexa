@@ -1,4 +1,4 @@
-import "Variable.css";
+@import "Variable.css";
 
 *{
     margin: 0;
@@ -22,7 +22,7 @@ import "Variable.css";
   --size-h2: 2.5rem;
   --size-h3: 2rem;
   --size-texte-btn:1.5rem;
-  --size-body: 1rem;
+  --size-body: 1.5rem;
 
   /*Graisse*/
 
@@ -43,57 +43,99 @@ body{
   font-size: var(--size-body);
   line-height: var(--hauteur-texte);
   
-  h2{
-    font-size: var(--size-h2);
-    font-weight: var(--texte-gras);
-  }
   h1{
     font-size: var(--size-h1);
     font-weight: var(--texte-gras);
     padding-top: 150px;
-    
+    line-height: 60px;
+  }
+
+  h2{
+    font-size: var(--size-h2);
+    font-weight: var(--texte-gras);
+    margin-bottom: 50px;
+  }
+
+  h3{
+    font-size: var(--size-h3);
+    font-weight: var(--texte-semi-gras) ;
+  }
+  
+
+  section{
+    margin:150px;
   }
 }
 
 header{
   background-color: var(--couleur-principale);
   color: var(--couleur-texte-clair);
-  height: 700px;
-
-  & div{
+  height: auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  
-  }
-  
-   & button{
-     margin-left: 350px;
-     margin-top: 150px;
-   }
+  gap: 50px;
+  padding-left: 200px;
 
-  p{
-    padding-top: 50px;
+  & p{
+    font-weight: var(--texte-gras);
+    font-size: 2rem;
   }
 
-  
+  button{
+    margin-bottom: 150px;
+    margin-top: 150px;
+  }
 }
 
-   button{
-     font-weight: var(--size-texte-btn);
-    background-color:var(--couleur-btn);
-    border-radius: var(--border-radius);
-    color: var(--couleur-texte-clair);
-    height: 60px;
-    width: 750px;
+button{
+  font-size: var(--size-texte-btn);
+  background-color:var(--couleur-btn);
+  border-radius: var(--border-radius);
+  color: var(--couleur-texte-clair);
+  height: 80px;
+  width: 750px;
+  margin-left: 350px;
+  
+  padding: auto;
+
+
+  & :hover{
+    text-decoration: underline;
+  }
     
-  } 
+} 
 
 
 .accroche{
   background-color: var(--couleur-principale);
   border-radius: var(--border-radius);
   color: var(--couleur-texte-clair);
-  height: 350px;
+  height: auto;
   margin: 150px;
+  padding: 50px;
+
+  & button{
+    margin: 50px;
+    margin-left: 25%;
+    
+  }
 }  
+
+li{
+  margin-left: 100px;
+  padding:20px;
+}
+
+hr{
+  margin-left:100px;
+  margin-right:100px;
+  border-width: 3px;
+  
+}
+
+footer{
+  display: block;
+  text-align: center;
+  margin:50px;
+  gap:20px;
+}
