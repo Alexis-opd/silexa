@@ -1,0 +1,39 @@
+/*Variable*/
+:root{
+  
+  /* Couleur*/
+  --couleur-principale:#1f2e4a;
+  --couleur-texte-clair:#f8f9fa;
+  --couleur-texte-principale: #0000;
+  --couleur-btn:#ff9b78;
+  --couleur-body:#F8F9FA;
+
+  /*Typographie*/
+
+  --size-h1: 3rem;
+  --size-h2: 2rem;
+  --size-h3: 1.5rem;
+  --size-h4: 1.2rem;
+  --size-texte-btn:1.5rem;
+  --size-body: 1.2rem;
+  --size-form: 1rem;
+
+  /*Graisse*/
+
+  --texte-gras: 700;
+  --texte-semi-gras: 500;
+  --texte-normal:400;
+  
+/*border-radius*/
+  --border-radius: 20px;
+
+/* Hauteur ligne */
+--hauteur-titre: 1.2;
+--hauteur-texte:1.6;
+}
+
+/*Variable Queries*/
+
+
+
+

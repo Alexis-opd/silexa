@@ -1,0 +1,220 @@
+/* Tablettes */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    padding: 80px 40px;
+  }
+
+  header .intro {
+    width: 100%;
+    gap: 2rem;
+  }
+
+  header .intro a {
+    margin: 2rem 0 0;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  h4,
+  p {
+    font-size: 1rem;
+  }
+
+  .logo {
+    height: 150px;
+  }
+
+  body section {
+    margin: 60px 32px;
+  }
+
+  .liste {
+    gap: 2rem;
+    padding: 32px;
+  }
+
+  .liste img {
+    width: 40%;
+    height: auto;
+  }
+
+  .accroche {
+    margin: 60px 32px;
+    padding: 60px 40px;
+  }
+
+  .accroche a {
+    margin: 2rem 0 0;
+  }
+
+  footer {
+    margin: 32px;
+  }
+
+  footer nav {
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+
+  progress {
+    width: 100%;
+    max-width: 800px;
+  }
+
+  .separation__btn {
+    gap: 2rem;
+  }
+
+  .btn__precedent,
+  .btn__suivant,
+  .btn__envoi {
+    margin: 80px 0;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 40px 20px;
+
+    h1 {
+     font-size: 2rem;
+    }
+
+    p{
+      font-size: 1rem;
+    }
+  }
+
+  header .intro {
+    width: 100%;
+    gap: 1.5rem;
+  }
+
+  header .intro a {
+    width: 100%;
+    margin: 1.5rem 0 0;
+  }
+
+
+  h2 {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  h4,
+  p {
+    font-size: 1rem;
+  }
+
+  .logo {
+    height: 100px;
+  }
+
+  .retour-accueil {
+    font-size: 1rem;
+  }
+
+  body section {
+    margin: 40px 20px;
+  }
+
+  .liste {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 20px;
+  }
+
+  .liste img {
+    width: 100%;
+    height: auto;
+  }
+
+  ul {
+    margin: 0;
+  }
+
+  li {
+    margin-left: 0.5rem;
+    padding: 12px;
+  }
+
+  hr {
+    margin: 0 20px;
+  }
+
+  .accroche {
+    margin: 40px 20px;
+    padding: 32px 20px;
+  }
+
+  .accroche a {
+    width: 100%;
+    margin: 24px 0 0;
+  }
+
+  .button {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1.1rem;
+  }
+
+  footer {
+    margin: 32px 20px;
+  }
+
+  footer nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  progress {
+    width: 100%;
+  }
+
+  form label {
+    padding: 12px 0;
+  }
+
+  form input,
+  form .description {
+    padding: auto;
+    height: 16px;
+  }
+
+  .separation__btn {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin: 16px 24px;
+  }
+
+  .btn__precedent,
+  .btn__suivant,
+  .btn__envoi {
+    width: 100%;
+    margin: 12px 0;
+  }
+}

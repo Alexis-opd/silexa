@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="style/variable.css" rel="stylesheet">
+  <link href="style/style.css" rel="stylesheet">
+  <link  href="style/question.css" rel="stylesheet">
+  <link href="style/breakpoint.css" rel="stylesheet">
+  <script src="scrpit/script.js" defer></script>
+  
+  <title>Silexa Developpeur Web</title>
+  <link rel="icon" href="image/logo.clair.png">
+</head>
+<body>
+<header class="hero">
+   <div class="intro">
+    <h1>Créons votre site web</h1>
+    <p>Vos réponses me permettra de mieux comprendre vos besoins</p> 
+    <label for="progress-bar">Étape 1 sur 6</label>
+    <progress id="progress-bar" value="16.67" max="100" class="progression">100 %</progress> 
+   </div>
+   <a href="index.html" class="retour-accueil">
+     <img src="image/logo.clair.png" class="logo" alt="Logo de l'entreprise"><strong>Accueil</strong>
+   </a>
+   
+  </header>
+  <main>
+    <section>
+        <form method="post" action="mailto:bachotet.a@gmail.com" id="questionnaire"  > 
+          <div class="etape" id="etape1">
+           <h2>Informations générales</h2>
+
+           <h3>Commençons par faire connaissance</h3>
+
+           <label for="nom">Nom et Prénom</label>
+           <input type="text" id="nom" name="nom">
+
+           <label for="entreprise">Nom de l'entreprise</label>
+           <input type="text" id="entreprise" name="entreprise"> 
+
+           <label for="email">Adresse mail de l'entreprise</label>
+           <input type="email" id="email" name="email" autocomplete="email">
+
+           <label for="phone">Téléphone</label>
+           <input type="tel" id="phone"  name="phone" autocomplete="tel"> 
+          <div >
+            <button type="button" class="btn__suivant">Suivant →</button>
+          </div>  
+            
+         </div>
+         <div class="etape" id="etape2" hidden>
+           <h2>Votre entreprise</h2>
+           
+           <h3>Parlez-moi de votre activité</h3> 
+           
+             <label for="activite">Quel est votre secteur d'activité ?</label >
+             <input type="text" id="activite" name="activite" placeholder=" Ex : Artisan, ...">
+
+             <label for="presentation">Présentez votre entreprise</label>
+             <textarea name="presentation" id="presentation" rows="5" cols="33" autocorrect="on"placeholder="Votre présentation ici..." class="description"></textarea>
+           
+           <div class="separation__btn">
+             <button type="button"  class="btn__precedent">Précédent</button>
+             <button type="button"  class="btn__suivant">Suivant →</button>
+           </div>
+         </div>
+         <div class="etape" id="etape3" hidden>
+           <h2>Objectifs du site</h2>
+           <h3>Le but principal de votre site</h3> 
+             <label for="activite"><input type="checkbox" name="activite"/>Présenter mon activité</label>
+             
+             <label><input type="checkbox" name="client" />Trouver de nouveaux clients</label>
+             
+             <label><input type="checkbox" name="vente"/>Vendre mes produits en ligne</label>
+             
+             <label><input type="checkbox" name="rdv"/>La prise de rendez-vous</label>
+
+             <label for="objectif">Autres objectifs :</label>
+             <textarea name="objectif" id="objectif" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
+
+            <div class="separation__btn">
+             <button type="button"  class="btn__precedent">Précédent</button>
+             <button type="button"  class="btn__suivant">Suivant →</button>
+           </div>
+         </div>  
+         <div class="etape" id="etape4" hidden>
+           <h2>Design et identité visuelle</h2>
+           <p>Dans cette étape nous verrons la charte graphique tout ce qui concerne la mise en page</p>
+
+           <h3>Définissons l'apparence de votre site</h3> 
+             <h4>Avez-vous un logo ?</h4>
+               <label><input type="checkbox" name="oui" value="true" />Oui (transférer)</label>
+              
+               <label> <input type="checkbox" name="non" value="false"/>Non</label>
+              
+              <h4>Avez-vous déjà les textes, images et vidéos nécessaires ?</h4>
+               <label for="ajout">Si oui précisez :</label>
+               <textarea name="ajout" id="ajout" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
+               <label><input type="checkbox" name="non" value="false"/>Non</label>
+               
+             <h4>Avez-vous des couleurs typographie ?</h4>
+               <label for="preciser">Si oui précisez :</label>
+               <textarea name="preciser" id="preciser" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
+               <label><input type="checkbox" name="style" value="false"/>Non</label>
+           <div class="separation__btn">
+              <button type="button" class="btn__precedent">Précédent</button>
+              <button type="button" class="btn__suivant">Suivant →</button>
+           </div>
+         </div>
+         <div class="etape" id="etape5" hidden>
+           <h2>Contenu du site</h2>
+           <h3>Précisons les contenus à intégrer</h3>
+             <h4>Quelles pages souahitez-vous ?</h4>
+               <label><input type="checkbox" name="Accueil"/>Accueil</label>
+
+               <label><input type="checkbox" name="apropos"/>A propos</label>
+
+               <label><input type="checkbox" name="services"/>Services / Prestations</label>
+
+               <label><input type="checkbox" name="galerie"/>Galerie photo</label>
+               
+               <label><input type="checkbox" name="tarifs"/>Tarifs</label>
+               
+               <label><input type="checkbox" name="contact"/>Contact</label>
+               
+               <label for="autre">Autre page :</label>
+               <textarea name="autre" id="autre" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
+           <div class="separation__btn">
+             <button type="button"  class="btn__precedent">Précédent</button>
+             <button type="button" class="btn__suivant">Suivant →</button>
+           </div>
+         </div> 
+         <div class="etape" id="etape6" hidden>
+           <h2>Informations complementaires</h2>
+
+           <h3>Un dernier mot sur votre site</h3>
+
+           <label for="site">Avez-vous des sites qui vous plaisent ? (mise en forme / couleurs,...)</label>
+           <textarea name="site" id="site" rows="5" cols="33" autocorrect="on"placeholder="Collez ici les liens des sites..." class="description"></textarea>
+           
+           <label for="precision">Autres précisions ou besoins particuliers</label>
+           <textarea name="precision" id="precision" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>  
+           
+           <label for="date">Dates souhaitée de mise en ligne</label>
+           <input type="date" id="date"  name="date"> 
+
+           <div class="separation__btn">
+             <button type="button"  class="btn__precedent">Précédent</button>
+             <button id="envoyer" class="btn__envoi">Envoyer</button>
+           </div>  
+         </div>
+         
+        </form> 
+    </section>
+
+  </main>
+  <hr>
+   <footer>
+   <img src="image/logo.fonce.png" alt="logo " class="logo__footer">
+    <nav> 
+      <a href="">©2026 Alexis Bachotet - Tous droits réservés</a>
+      <a href="">• Mentions légales</a> 
+      <a href="">• Politique de confidentialité</a>
+      <a href="mailto:bachotet.a@gmail.com">• Contact</a>
+    </nav>  
+    
+  </footer>
+</body>
+</html>
