@@ -96,6 +96,7 @@ header{
 /*fonctionnalité bouton*/
 
 .button {
+  flex:1;
   width: 100%;
   max-width: 600px;
   background-color: var(--couleur-btn);
@@ -107,11 +108,14 @@ header{
   font-weight: var(--texte-gras);
   text-decoration: none;
   cursor: pointer;
-  transition: 0.3s ease;
+  transition: all 0.5s ease-out;
 }
 
 .button:hover {
   text-decoration: underline;
+  background-color: none;
+  color: black; 
+  border:2px solid;
 }
 
 /*Section containeur*/
