@@ -107,7 +107,7 @@ header{
   font-weight: var(--texte-gras);
   text-decoration: none;
   cursor: pointer;
-  transition: 0.3s ease;
+  transition: all 0.5s ease-out;
 }
 
 .button:hover {
@@ -140,6 +140,8 @@ ul{
 li{
 
   padding:20px;
+  border-radius: var(--border-radius );
+  
 }
 
 hr{
