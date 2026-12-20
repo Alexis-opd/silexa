@@ -17,17 +17,19 @@
 </head>
 <body>
 <header class="hero">
+  <a href="index.html" class="retour-accueil">
+     <img src="image/logo.clair.png" class="logo" alt="Logo de l'entreprise"><strong>Accueil</strong>
+   </a>
    <div class="intro">
     <h1>Créons votre site web</h1>
     <p>Vos réponses me permettra de mieux comprendre vos besoins</p> 
     <label for="progress-bar">Étape 1 sur 6</label>
     <progress id="progress-bar" value="16.67" max="100" class="progression">100 %</progress> 
    </div>
-   <a href="index.html" class="retour-accueil">
-     <img src="image/logo.clair.png" class="logo" alt="Logo de l'entreprise"><strong>Accueil</strong>
-   </a>
+   
    
   </header>
+  <hr>
   <main>
     <section>
         <form method="post" action="mailto:bachotet.a@gmail.com" id="questionnaire"  > 
@@ -57,11 +59,11 @@
            
            <h3>Parlez-moi de votre activité</h3> 
            
-             <label for="activite">Quel est votre secteur d'activité ?</label >
-             <input type="text" id="activite" name="activite" placeholder=" Ex : Artisan, ...">
+             <label for="secteur-activite">Quel est votre secteur d'activité ?</label >
+             <input type="text" id="secteur-activite" name="secteur-activite" placeholder=" Ex : Artisan, ...">
 
-             <label for="presentation">Présentez votre entreprise</label>
-             <textarea name="presentation" id="presentation" rows="5" cols="33" autocorrect="on"placeholder="Votre présentation ici..." class="description"></textarea>
+             <label for="presentation_entreprise">Présentez votre entreprise</label>
+             <textarea name="presentation_entreprise" id="presentation_entreprise" rows="5" cols="33" autocorrect="on"placeholder="Votre présentation ici..." class="description"></textarea>
            
            <div class="separation__btn">
              <button type="button"  class="btn__precedent">Précédent</button>
@@ -71,7 +73,7 @@
          <div class="etape" id="etape3" hidden>
            <h2>Objectifs du site</h2>
            <h3>Le but principal de votre site</h3> 
-             <label for="activite"><input type="checkbox" name="activite"/>Présenter mon activité</label>
+             <label><input type="checkbox" name="activite"/>Présenter mon activité</label>
              
              <label><input type="checkbox" name="client" />Trouver de nouveaux clients</label>
              
@@ -93,19 +95,19 @@
 
            <h3>Définissons l'apparence de votre site</h3> 
              <h4>Avez-vous un logo ?</h4>
-               <label><input type="checkbox" name="oui" value="true" />Oui (transférer)</label>
+               <label for="logo-oui"><input type="radio" id="logo-oui" name="logo" value="oui" />Oui (transférer)</label>
               
-               <label> <input type="checkbox" name="non" value="false"/>Non</label>
+               <label for="logo-non"><input type="radio" id="logo-non" name="logo" value="non"/>Non</label>
               
               <h4>Avez-vous déjà les textes, images et vidéos nécessaires ?</h4>
-               <label for="ajout">Si oui précisez :</label>
-               <textarea name="ajout" id="ajout" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
-               <label><input type="checkbox" name="non" value="false"/>Non</label>
+               <label for="contenus-oui"><input type="radio" id="contenus-oui" name="contenus" value="oui"/>Oui (transférer)</label>
+            
+               <label for="contenus-non"><input type="radio" id="contenus-non" name="contenus" value="non"/>Non</label>
                
              <h4>Avez-vous des couleurs typographie ?</h4>
-               <label for="preciser">Si oui précisez :</label>
-               <textarea name="preciser" id="preciser" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
-               <label><input type="checkbox" name="style" value="false"/>Non</label>
+               <label for="couleurs-oui"><input type="radio" id="couleurs-oui" name="couleurs" value="oui"/>Oui (transférer)</label>
+  
+               <label for="couleurs-non"><input type="radio" id="couleurs-non" name="couleurs" value="non"/>Non</label>  
            <div class="separation__btn">
               <button type="button" class="btn__precedent">Précédent</button>
               <button type="button" class="btn__suivant">Suivant →</button>

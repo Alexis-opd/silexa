@@ -16,6 +16,14 @@
     margin: 2rem 0 0;
   }
 
+  header p{
+    font-size: 1.5rem;
+  }
+
+  .accroche{
+    margin: 25px;
+  }
+
   h1 {
     font-size: 2rem;
   }
@@ -30,7 +38,7 @@
 
   h4,
   p {
-    font-size: 1rem;
+    font-size: 1.2rem;
   }
 
   .logo {
@@ -42,12 +50,18 @@
   }
 
   .liste {
-    gap: 2rem;
-    padding: 32px;
+    flex-direction: column; 
+    gap:25px;
+    
+    .liste_points{
+      margin-top: 100px;
+      width: 100%;
+    }
   }
 
+
   .liste img {
-    width: 40%;
+    width: 100%;
     height: auto;
   }
 
@@ -62,6 +76,9 @@
 
   footer {
     margin: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   footer nav {
@@ -71,7 +88,8 @@
 
   progress {
     width: 100%;
-    max-width: 800px;
+    max-width: 600px;
+    margin: 20px 10px 50px;
   }
 
   .separation__btn {
@@ -81,12 +99,14 @@
   .btn__precedent,
   .btn__suivant,
   .btn__envoi {
-    margin: 80px 0;
+    margin: 80px 25px;
   }
 }
 
 /* Mobiles */
 @media (max-width: 768px) {
+
+  /*QUERIES HEADER*/
   header {
     flex-direction: column;
     align-items: center;
@@ -97,9 +117,7 @@
      font-size: 2rem;
     }
 
-    p{
-      font-size: 1rem;
-    }
+ 
   }
 
   header .intro {
@@ -108,29 +126,38 @@
   }
 
   header .intro a {
-    width: 100%;
+    width: 80%;
     margin: 1.5rem 0 0;
   }
 
+  p,
+  header p,
+  header label{
+    font-size: 1rem;
+    text-align:match-parent;
+    text-wrap: initial;
+    }
 
+  /* QUERIES TAILLES */
   h2 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     margin-bottom: 2rem;
   }
 
   h3 {
-    font-size: 1rem;
-    margin-top: 1.5rem;
+    font-size:medium;
+    margin-top: 1.2rem;
   }
 
-  h4,
-  p {
+  h4{
     font-size: 1rem;
   }
 
   .logo {
     height: 100px;
   }
+
+
 
   .retour-accueil {
     font-size: 1rem;
@@ -140,6 +167,9 @@
     margin: 40px 20px;
   }
 
+
+
+  /*Queries liste ordonnée */
   .liste {
     flex-direction: column;
     gap: 2rem;
@@ -157,31 +187,33 @@
 
   li {
     margin-left: 0.5rem;
-    padding: 12px;
+    font-size: small;
+
+    h3{
+      font-size: 1.2rem;
+      padding-bottom: 8px;
+    }
   }
 
   hr {
-    margin: 0 20px;
+    margin: 100px 20px;
   }
 
-  .accroche {
-    margin: 40px 20px;
-    padding: 32px 20px;
-  }
-
-  .accroche a {
-    width: 100%;
-    margin: 24px 0 0;
-  }
 
   .button {
-    width: 100%;
+    width: 80%;
     padding: 8px 12px;
     font-size: 1.1rem;
+  
   }
+ 
 
+
+  /*Queries footer*/
   footer {
-    margin: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   footer nav {
@@ -190,19 +222,45 @@
     gap: 10px;
   }
 
+
   progress {
     width: 100%;
+    max-width:600px;
+    height: 16px;
   }
+
+
+  /*Queries lancer votre projet*/
+  .accroche{
+    margin:5px;
+    padding:25px 20px 15px;
+    
+    .accroche .button{
+      margin: 50% 0;
+    }
+  }
+
+  /*Queries questionnaire*/
+
 
   form label {
     padding: 12px 0;
+    font-size: medium;
   }
 
-  form input,
-  form .description {
+  form input{
     padding: auto;
     height: 16px;
   }
+
+  form input[type="checkbox"]{
+    width:15px;
+    height:15px; 
+    border:none;  
+  }
+  
+
+  /*Queries bouton*/
 
   .separation__btn {
     flex-direction: column;
@@ -214,7 +272,7 @@
   .btn__precedent,
   .btn__suivant,
   .btn__envoi {
-    width: 100%;
-    margin: 12px 0;
+    width: 80%;
+    margin: 50px 25px 0;
   }
 }

@@ -9,8 +9,11 @@
 body{
   font-size: var(--size-body);
   line-height: var(--hauteur-texte);
-  background-color: var(--couleur-body);
   color: var(--hauteur-texte-principale);
+  background: linear-gradient(to bottom,
+  #1f2e4a 70%,
+  rgb(92, 151, 240));
+  color: var(--couleur-texte-clair);
 
   
   h1{
@@ -57,13 +60,13 @@ body{
 /*style du header*/
 header{
   display: flex;
+  flex-direction: row-reverse;
   justify-content:space-between;
   padding:150px;
-  background-color: var(--couleur-principale);
-  color: var(--couleur-texte-clair);
 
   header nav a{
     text-decoration: none;
+  
   }
 
   .intro{
@@ -100,59 +103,23 @@ header{
   max-width: 600px;
   background-color: var(--couleur-btn);
   color: var(--couleur-texte-clair);
-  border: none;
   padding: 16px 24px;
   border-radius: var(--border-radius);
   font-size: var(--size-texte-btn);
   font-weight: var(--texte-gras);
   text-decoration: none;
   cursor: pointer;
-  transition: 0.3s ease;
+  transition: 0.5s ease;
 }
 
 .button:hover {
   text-decoration: underline;
+  transform:scale3d(1.1,1.1,1.1);
+  box-shadow: 12px 5px 5px;
+  transition-timing-function: cubic-bezier(.21,.69,1,.99);
+
 }
 
-/*Section containeur*/
-.accroche{
-  background-color: var(--couleur-principale);
-  border-radius: var(--border-radius);
-  color: var(--couleur-texte-clair);
-  height: auto;
-  display: flex;
-  flex-direction: column; 
-  padding: 100px 150px 100px;
-  margin: 100px;
-}
-
-.accroche a{
-  text-align: center;
-  align-self: center;
-  margin: 50px;
-}
-
-/*Deuxième section liste et image */
-ul{
-  margin:50px;
-}
-
-li{
-
-  padding:20px;
-}
-
-hr{
-  margin-left:100px;
-  margin-right:100px;
-}
-
-.liste{
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  padding:50px;
-}
 
 
 /*mise en page footer*/
@@ -172,7 +139,6 @@ footer{
 
   nav a:hover{
     text-decoration: underline;
-    transition:cubic-bezier(.1,1.1,.83,.93)
   }
 
   .logo__footer{

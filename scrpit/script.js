@@ -178,3 +178,23 @@ document.querySelectorAll(".btn__precedent").forEach((bouton) => {
   });
 });
 
+document.querySelectorAll('input[type="radio"]').forEach((radio) => {
+  radio.dataset.eteCoche = "false";
+
+  radio.addEventListener("click", () => {
+    if (radio.dataset.eteCoche === "true") {
+      radio.checked = false;
+      radio.dataset.eteCoche = "false";
+      return;
+    }
+
+    document
+      .querySelectorAll(`input[type="radio"][name="${radio.name}"]`)
+      .forEach((memeGroupe) => {
+        memeGroupe.dataset.eteCoche = "false";
+      });
+
+    radio.dataset.eteCoche = "true";
+  });
+});
+
