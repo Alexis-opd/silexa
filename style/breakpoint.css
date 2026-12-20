@@ -52,11 +52,11 @@
   .liste {
     flex-direction: column; 
     gap:25px;
-    
-    .liste_points{
-      margin-top: 100px;
-      width: 100%;
-    }
+  }
+
+  .liste_points{
+    margin-top: 100px;
+    width: 100%;
   }
 
 
@@ -67,12 +67,10 @@
 
   .accroche {
     margin: 60px 32px;
-    padding: 60px 40px;
+    padding: 48px 32px;
   }
 
-  .accroche a {
-    margin: 2rem 0 0;
-  }
+
 
   footer {
     margin: 32px;
@@ -112,12 +110,19 @@
     align-items: center;
     gap: 2rem;
     padding: 40px 20px;
+  }
 
-    h1 {
-     font-size: 2rem;
-    }
+  header h1 {
+    font-size: 2rem;
+  }
 
- 
+  header h2{
+    font-size: 1.2rem;
+  }
+
+  header p{
+    font-size: 1rem;
+    max-width: 500px;
   }
 
   header .intro {
@@ -188,11 +193,11 @@
   li {
     margin-left: 0.5rem;
     font-size: small;
+  }
 
-    h3{
-      font-size: 1.2rem;
-      padding-bottom: 8px;
-    }
+  li h3{
+    font-size: 1.2rem;
+    padding-bottom: 8px;
   }
 
   hr {
@@ -232,12 +237,13 @@
 
   /*Queries lancer votre projet*/
   .accroche{
-    margin:5px;
-    padding:25px 20px 15px;
-    
-    .accroche .button{
-      margin: 50% 0;
-    }
+    margin: 40px 20px;
+    padding: 32px 20px;
+  }
+
+  .accroche .button{
+    width: 80%;
+    margin: 8px 8px 0;
   }
 
   /*Queries questionnaire*/
@@ -249,14 +255,15 @@
   }
 
   form input{
-    padding: auto;
-    height: 16px;
+    padding: 18px;
+    height: 48px;
   }
 
-  form input[type="checkbox"]{
+  form input[type="checkbox"],
+  form input[type="radio"]{
     width:15px;
     height:15px; 
-    border:none;  
+    padding: 0;
   }
   
 

@@ -32,7 +32,9 @@
   <hr>
   <main>
     <section>
-        <form method="post" action="mailto:bachotet.a@gmail.com" id="questionnaire"  > 
+        <form method= "post" action="https://formsubmit.co/bachotet.a@gmail.com" id="questionnaire"  > 
+         <input type="hidden" name="_subject" value="Nouvelle demaonde client - SIXELA">
+         <input type="hidden" name="_template" value="table">
           <div class="etape" id="etape1">
            <h2>Informations générales</h2>
 
@@ -41,8 +43,8 @@
            <label for="nom">Nom et Prénom</label>
            <input type="text" id="nom" name="nom">
 
-           <label for="entreprise">Nom de l'entreprise</label>
-           <input type="text" id="entreprise" name="entreprise"> 
+           <label for="nom_entreprise">Nom de l'entreprise</label>
+           <input type="text" id="nom_entreprise" name="nom_entreprise"> 
 
            <label for="email">Adresse mail de l'entreprise</label>
            <input type="email" id="email" name="email" autocomplete="email">
@@ -75,11 +77,11 @@
            <h3>Le but principal de votre site</h3> 
              <label><input type="checkbox" name="activite"/>Présenter mon activité</label>
              
-             <label><input type="checkbox" name="client" />Trouver de nouveaux clients</label>
+             <label><input type="checkbox" name="nouveaux_client" />Trouver de nouveaux clients</label>
              
-             <label><input type="checkbox" name="vente"/>Vendre mes produits en ligne</label>
+             <label><input type="checkbox" name="vente_produit"/>Vendre mes produits en ligne</label>
              
-             <label><input type="checkbox" name="rdv"/>La prise de rendez-vous</label>
+             <label><input type="checkbox" name="prise_rdv"/>La prise de rendez-vous</label>
 
              <label for="objectif">Autres objectifs :</label>
              <textarea name="objectif" id="objectif" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
@@ -117,20 +119,20 @@
            <h2>Contenu du site</h2>
            <h3>Précisons les contenus à intégrer</h3>
              <h4>Quelles pages souahitez-vous ?</h4>
-               <label><input type="checkbox" name="Accueil"/>Accueil</label>
+               <label><input type="checkbox" name="page-accueil"/>Accueil</label>
 
-               <label><input type="checkbox" name="apropos"/>A propos</label>
+               <label><input type="checkbox" name="page-apropos"/>A propos</label>
 
-               <label><input type="checkbox" name="services"/>Services / Prestations</label>
+               <label><input type="checkbox" name="page-services"/>Services / Prestations</label>
 
-               <label><input type="checkbox" name="galerie"/>Galerie photo</label>
+               <label><input type="checkbox" name="page-galerie"/>Galerie photo</label>
                
-               <label><input type="checkbox" name="tarifs"/>Tarifs</label>
+               <label><input type="checkbox" name="page-tarifs"/>Tarifs</label>
                
-               <label><input type="checkbox" name="contact"/>Contact</label>
+               <label><input type="checkbox" name="page-contact"/>Contact</label>
                
-               <label for="autre">Autre page :</label>
-               <textarea name="autre" id="autre" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
+               <label for="autre-page">Autre page :</label>
+               <textarea name="autre-page" id="autre-page" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
            <div class="separation__btn">
              <button type="button"  class="btn__precedent">Précédent</button>
              <button type="button" class="btn__suivant">Suivant →</button>
@@ -141,14 +143,14 @@
 
            <h3>Un dernier mot sur votre site</h3>
 
-           <label for="site">Avez-vous des sites qui vous plaisent ? (mise en forme / couleurs,...)</label>
-           <textarea name="site" id="site" rows="5" cols="33" autocorrect="on"placeholder="Collez ici les liens des sites..." class="description"></textarea>
+           <label for="site-plaisant">Avez-vous des sites qui vous plaisent ? (mise en forme / couleurs,...)</label>
+           <textarea name="site-plaisant" id="site-plaisant" rows="5" cols="33" autocorrect="on"placeholder="Collez ici les liens des sites..." class="description"></textarea>
            
-           <label for="precision">Autres précisions ou besoins particuliers</label>
-           <textarea name="precision" id="precision" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>  
+           <label for="precision-besoin-particulier">Autres précisions ou besoins particuliers</label>
+           <textarea name="precision-besoin-particulier" id="precision-besoin-particulier" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>  
            
            <label for="date">Dates souhaitée de mise en ligne</label>
-           <input type="date" id="date"  name="date"> 
+           <input type="date-en-ligne" id="date-en-ligne"  name="date-en-ligne"> 
 
            <div class="separation__btn">
              <button type="button"  class="btn__precedent">Précédent</button>

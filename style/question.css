@@ -31,39 +31,35 @@
   font-size:x-large;
 }
 
-form{
-  label{
-    display: block;
-    padding:25px;
-    font-size: var(--size-body);
-    margin-top: 25px;
-  }
+form label{
+  display: block;
+  padding:25px;
+  font-size: var(--size-body);
+  margin-top: 25px;
+}
 
-  input{
-    height: 60px;
-    margin-right: 20px;
-  }
+form input{
+  height: 60px;
+  margin-right: 20px;
+}
 
-  .description{
-    height: 200px;
-  }
+form .description{
+  height: 200px;
+}
 
-  input,
-  .description{
-   width: 100%;
-   max-width: 1000px;
-   padding: 18px;
-   border-radius: var(--border-radius);
-   border: 2px solid black;
-   font-size: var(--size-form);
-  }
+form input,
+form .description{
+  width: 100%;
+  max-width: 1000px;
+  padding: 18px;
+  border-radius: var(--border-radius);
+  border: 2px solid black;
+  font-size: var(--size-form);
+}
 
-  input:active,
-  .description:active{
-    transform: rotate3d(1.1,1.1,1.1);
-  }
-
-    
+form input:active,
+form .description:active{
+  transform: scale(1.02);
 }
 
 form input[type="checkbox"],
