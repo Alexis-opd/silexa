@@ -1,23 +1,22 @@
 
 
-/*const email=document.getElementById("email")
+const email=document.getElementById("email")
 email.addEventListener ("keyup", function (event){
  if (email.validity.typeMismatch){
     email.setCustomValidity("Entrez votre mail");
   }else{
-    email.setCustomValidity("");
+    email.setCustomValidity("Invalide");
   }
-});
 console.log(email)
-
-const envoi=document.querySelector("envoyer");*/
+});
+const envoi=document.querySelector("#envoyer");
 
 // Chercher les différents éléments de la page
 const etapes = document.querySelectorAll(".etape");
 const progression = document.getElementById("progress-bar");
 const libelleEtape = document.querySelector('label[for="progress-bar"]');
 const nbEtapes = etapes.length;
-console.log("Nombre d'étapes :", nbEtapes);
+
 
 //Nombre de page//
 
@@ -30,6 +29,8 @@ function afficherEtape(numeroEtape) {
 
   const numeroAffiche = numeroEtape + 1;
 
+  
+
   libelleEtape.textContent = `Étape ${numeroAffiche} sur ${nbEtapes}`;
   progression.value = (numeroAffiche / nbEtapes) * 100;
 }
@@ -41,6 +42,7 @@ document.querySelectorAll(".btn__suivant").forEach((bouton) => {
     if (etapeActive < nbEtapes - 1) {
       etapeActive += 1;
       afficherEtape(etapeActive);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   });
 });
@@ -50,7 +52,47 @@ document.querySelectorAll(".btn__precedent").forEach((bouton) => {
     if (etapeActive > 0) {
       etapeActive -= 1;
       afficherEtape(etapeActive);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   });
 });
 
+document.querySelectorAll('input[type="radio"]').forEach((radio) => {
+  radio.dataset.eteCoche = "false";
+
+  radio.addEventListener("click", () => {
+    if (radio.dataset.eteCoche === "true") {
+      radio.checked = false;
+      radio.dataset.eteCoche = "false";
+      return;
+    }
+
+    document
+      .querySelectorAll(`input[type="radio"][name="${radio.name}"]`)
+      .forEach((memeGroupe) => {
+        memeGroupe.dataset.eteCoche = "false";
+      });
+
+    radio.dataset.eteCoche = "true";
+  });
+});
+
+const form = document.getElementById("questionnaire");
+const boutonDemarrage = document.getElementById("newWindow");
+const messageDemarrage = document.getElementById("log");
+
+function demarrerQuestionnaire() {
+  boutonDemarrage.hidden = true;
+  messageDemarrage.hidden = true;
+  form.hidden = false;
+
+  document.getElementById("nom").focus();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+if (sessionStorage.getItem("questionnaireDemarre") === "true") {
+  demarrerQuestionnaire();
+  sessionStorage.removeItem("questionnaireDemarre");
+}
+
+boutonDemarrage.addEventListener("click", demarrerQuestionnaire);

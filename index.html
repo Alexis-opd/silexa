@@ -8,6 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
   <link href="style/variable.css" rel="stylesheet">
   <link href="style/style.css" rel="stylesheet">
+  <link href="style/index.css" rel="stylesheet">
   <link href="style/breakpoint.css" rel="stylesheet">
   <title>Silexa Developpeur Web</title>
   <link rel="icon" href="image/logo.clair.png">
@@ -18,43 +19,45 @@
   <img src="image/logo.clair.png" alt="logo de l'entreprise" class="logo">
   <div class="intro">
      <h1>Donnez vie à votre projet sur le web</h1>
-     <p>Je vais vous accompagner dans la création de votre site internet,<br>
+     <p>Je vais vous accompagner dans la création de votre site internet,
         avec une solution adaptée à votre activité et à vos objectifs.
      </p>  
-     <a href="question.html" class="button">Présenter mon projet</a>
    </div>
    
   </header>
-
+  <hr>
   <main>
     <section>
      <h2><span>Qui suis-je ?</span></h2>
-     <p>Je suis Alexis Bachotet, développeur Web, j'aide les professionnels à développer leur présence <br>
+     <p>Je suis Alexis Bachotet, développeur Web, j'aide les professionnels à développer leur présence
        en ligne grâce à des sites modernes, clairs et adaptés à leurs besoins. 
      </p>
     </section>
 
-    <hr>
 
     <section>
      <div class="liste">
-       <ul><h2>Comment ça fonctionne ?</h2>
-         <li>
-           <h3>Vous présentez votre projet</h3>
-           Vous remplissez le questionnaire.</p> 
-         </li>
-    
-         <li>
-           <h3>J'étudie vos besoins</h3>
-           Je prends connaissance de vos attentes.</p>
-         </li>
-
-         <li>
-           <h3>Nous construisons votre projet</h3>
-           Nous définissons ensemble la suite.</p>
-         </li>
-       </ul>
        <img src="image/photo.accueil.png" alt="photo d'un bureau avec un ordinateur, une checklist" height="600px">
+       <ul><h2>Comment ça fonctionne ?</h2>
+         <div class="liste_points"> 
+           <li>
+             <h3>Vous présentez votre projet</h3>
+             <p>Vous remplissez le questionnaire.</p> 
+           </li>
+         </div>
+         <div class="liste_points">
+           <li>
+             <h3>J'étudie vos besoins</h3>
+             <p>Je prends connaissance de vos attentes.</p>
+           </li>
+         </div>
+         <div class="liste_points">
+           <li>
+             <h3>Nous construisons votre projet</h3>
+             <p>Nous définissons ensemble la suite.</p>
+           </li>
+         </div>
+        </ul>
      </div>
     </section>
 
@@ -63,7 +66,7 @@
       
       <p>Prenez le temps fe me parler de vos envies et de vos besoins.</p>
       
-      <a href="question.html" class="button">Commencer le questionnaire</a>
+      <a href="question.html" class="button" onclick="sessionStorage.setItem('questionnaireDemarre', 'true')">Commencer le questionnaire</a>
     </div>
 
   </main>
@@ -71,7 +74,7 @@
     <hr>
   
   <footer>
-   <img src="image/logo.fonce.png" alt="logo " class="logo__footer">
+   <img src="image/logo.clair.png" alt="logo " class="logo__footer">
     <nav> 
       <a href="">©2026 Alexis Bachotet - Tous droits réservés</a>
       <a href="">• Mentions légales</a> 

@@ -1,0 +1,52 @@
+/*Section containeur*/
+.accroche{
+  border: 2px solid var(--couleur-clair);
+  border-radius: var(--border-radius);
+  height: auto;
+  display: flex;
+  flex-direction: column; 
+  gap: 24px;
+  padding: 64px 48px;
+  margin: 250px;
+}
+
+.accroche a{
+  text-align: center;
+  align-self: center;
+
+}
+
+/*Deuxième section liste et image */
+ul{
+  margin:50px;
+}
+
+hr{
+  margin-left:100px;
+  margin-right:100px;
+}
+
+.liste{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+  align-items: center;
+  padding:100px;
+  margin: 150px 0 350px;
+
+  .liste_points{
+     border: 2px solid var(--couleur-clair);
+     border-radius: var(--border-radius);
+     margin:32px;
+     padding:0  64px 32px;
+   }
+
+   .liste_points:hover{
+    transform: scale(1.1);
+    transition-duration: 0.5s;
+    box-shadow: 12px 5px 5px;
+    
+   
+   }
+
+}

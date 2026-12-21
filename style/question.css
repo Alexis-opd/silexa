@@ -1,9 +1,19 @@
 
-
-h2{
-    color:black;
+#newWindow{
+  margin-left: 30%;
 }
 
+#newWindow[hidden],
+#log[hidden],
+#questionnaire[hidden] {
+  display: none;
+
+ #newWindow:hover{
+    transform: scale(1.02);
+    box-shadow: 12px 5px 5px rgba(0, 0, 0, 0.3);
+  }   
+
+}
 .progression {
   appearance: none;
   -webkit-appearance: none;
@@ -36,50 +46,59 @@ h2{
 }
 
 form{
+  margin:25rem 0 15rem;
 
-    label{
-        display: block;
-        padding:16px;
-    }
+  label{
+   display: block;
+   padding:25px;
+   font-size: var(--size-body);
+   margin-top: 25px;
+  }
 
-    input{
-     height: 60px;
-     margin-right: 18px;
-    }
+  input{
+   height: 60px;
+   margin-right: 20px;
+  }
 
-    .description{
-     height: 200px;
-    }
+ .description{
+   height: 200px;
+  }
 
-    input,
-    .description{
-     width: 100%;
-     max-width: 1000px;
-     padding: 18px;
-     border-radius: var(--border-radius);
-     border:2px solid var(--couleur-principale);
-     font-size: var(--size-form);
-    }
+  input,
+ .description{
+   width: 100%;
+   max-width: 1000px;
+   padding: 18px;
+   border-radius: var(--border-radius);
+   border: 1px solid;
+   font-size: var(--size-form);
+  }
 
-    
+ input:active,
+ .description:active{
+   transform: scale(1.02);
+  }
+  
+  .fichier{
+
+  }
+
+ input[type="checkbox"],
+ input[type="radio"]{
+   width:20px;
+   height:20px; 
+   margin-right: 8px;
+   accent-color: var(--couleur-principale);
+   border-color: azure;
+  }
+
 }
-
-form input[type="checkbox"],
-form input [type="radio"]{
- width:20px;
- height:20px; 
- border: none;
- border-radius: 50%;
- background-color: var(--couleur-principale);
-}
-
-
    
 
 
 progress{
     color: var(--couleur-btn);
-    block-size: 50px;
+    block-size: 30px;
     inline-size: 10em;
     vertical-align: -0.2em;
     width: 1200px;
@@ -91,16 +110,11 @@ progress{
     .separation__btn{
      display: flex;
      justify-content: space-around;
-     gap: 24rem;
-
+     margin-top: 100px;
     }
 
-    .btn__suivant{
-     align-self: flex-end;
-     gap: 150px;
-     max-width: 200px; 
-    }    
 
+  
     .btn__suivant,
     .btn__envoi{
      background-color: var(--couleur-btn);
@@ -124,14 +138,18 @@ progress{
      text-decoration: none;
      cursor: pointer;
      transition: 0.3s ease;
-     margin: 150px 50px;
+     margin: 150px 150px 150px;
      color: var(--couleur-texte-clair);
   }
 
-.btn__suivant :hover,
+.btn__suivant:hover,
 .btn__precedent:hover,
 .btn__envoi:hover{
-    text-decoration: underline;
+  text-decoration: underline;
+  transform:scale3d(1.1,1.1,1.1);
+  box-shadow: 12px 5px 5px;
+  transition-timing-function: cubic-bezier(.21,.69,1,.99);
+  animation: 3s ease-in-out;
     
 }
 
