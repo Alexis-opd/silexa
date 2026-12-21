@@ -1,5 +1,5 @@
 /* Tablettes */
-@media (min-width: 769px) and (max-width: 1024px) {
+@media (min-width: 769px) and (max-width: 1440px) {
   header {
     flex-direction: column;
     align-items: center;
@@ -70,6 +70,10 @@
     padding: 48px 32px;
   }
 
+  form{
+
+  }
+
 
 
   footer {
@@ -105,35 +109,37 @@
 @media (max-width: 768px) {
 
   /*QUERIES HEADER*/
+
   header {
     flex-direction: column;
     align-items: center;
     gap: 2rem;
     padding: 40px 20px;
+    
+    h1 {
+     font-size: 2rem;
+    }
+
+   h2{
+     font-size: 1.2rem;
+    }
+
+    p{
+     font-size: 1rem;
+     max-width: 500px;
+    }
+
+   .intro {
+     width: 100%;
+     gap: 1.5rem;
+    }
+
+   .intro a {
+     width: 80%;
+     margin: 1.5rem 0 0;
+    }
   }
 
-  header h1 {
-    font-size: 2rem;
-  }
-
-  header h2{
-    font-size: 1.2rem;
-  }
-
-  header p{
-    font-size: 1rem;
-    max-width: 500px;
-  }
-
-  header .intro {
-    width: 100%;
-    gap: 1.5rem;
-  }
-
-  header .intro a {
-    width: 80%;
-    margin: 1.5rem 0 0;
-  }
 
   p,
   header p,
@@ -141,7 +147,7 @@
     font-size: 1rem;
     text-align:match-parent;
     text-wrap: initial;
-    }
+  }
 
   /* QUERIES TAILLES */
   h2 {
@@ -178,39 +184,55 @@
   .liste {
     flex-direction: column;
     gap: 2rem;
-    padding: 20px;
+    padding: 10px;
+  
+    img {
+     width: 100%;
+     height: auto;
+    }
+
+    ul {
+     margin: 0;
+    }
+
+    li {
+     margin: 0;
+     width: 100%;
+     padding: 0;
+    }
+
+    li h2,
+    li h3{
+     font-size: 1.1rem;
+     padding-bottom: 10px;
+     text-align: start;
+    }
+
+    p{
+      font-size: 0.8rem;
+      text-align: start;
+    }
+
   }
 
-  .liste img {
-    width: 100%;
-    height: auto;
-  }
-
-  ul {
-    margin: 0;
-  }
-
-  li {
-    margin-left: 0.5rem;
-    font-size: small;
-  }
-
-  li h3{
-    font-size: 1.2rem;
-    padding-bottom: 8px;
-  }
 
   hr {
     margin: 100px 20px;
   }
 
+  #newWindow{
+    width: 50%;
+    font-size: small;
+  }
 
-  .button {
+  .button{
     width: 80%;
     padding: 8px 12px;
     font-size: 1.1rem;
   
   }
+
+
  
 
 
@@ -248,38 +270,39 @@
 
   /*Queries questionnaire*/
 
-
-  form label {
-    padding: 12px 0;
-    font-size: medium;
-  }
-
-  form input{
-    padding: 18px;
-    height: 48px;
-  }
-
-  form input[type="checkbox"],
-  form input[type="radio"]{
-    width:15px;
-    height:15px; 
-    padding: 0;
-  }
+ form{
+    margin:20rem 0 20rem;
   
+   label {
+     padding: 12px 0;
+     font-size: medium;
+    }
+
+    input{
+     padding: 18px;
+     height: 48px;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"]{
+     width:15px;
+     height:15px; 
+     padding: 0;
+    }
+  }
 
   /*Queries bouton*/
 
   .separation__btn {
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
-    margin: 16px 24px;
+    margin: 4px;
   }
-
+  
   .btn__precedent,
   .btn__suivant,
   .btn__envoi {
     width: 80%;
-    margin: 50px 25px 0;
+    margin: 100px 35px 0;
   }
 }

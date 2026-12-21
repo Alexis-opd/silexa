@@ -10,9 +10,8 @@ body{
   font-size: var(--size-body);
   line-height: var(--hauteur-texte);
   color: var(--couleur-texte-clair);
-  background: linear-gradient(to bottom,
-  #1f2e4a 70%,
-  rgb(92, 151, 240));
+  background: repeating-linear-gradient(45deg, #3b527c 15%,#1f2e4a 30%);
+
 }
 
 body h1{
@@ -92,7 +91,8 @@ header p{
 
 /*fonctionnalité bouton*/
 
-.button {
+.button,
+#newWindow {
   width: 100%;
   max-width: 600px;
   background-color: var(--couleur-btn);
@@ -107,7 +107,7 @@ header p{
   transition: all 0.5s ease-out;
 }
 
-.button:hover {
+.button:hover{
   text-decoration: underline;
   transform:scale3d(1.1,1.1,1.1);
   box-shadow: 12px 5px 5px;
@@ -172,7 +172,7 @@ footer nav {
 
 footer nav a{
   text-decoration: none;
-  color: var(--couleur-principale);
+  color: var(--couleur-texte-clair);
 }
 
 footer nav a:hover{

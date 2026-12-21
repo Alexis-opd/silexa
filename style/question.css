@@ -1,5 +1,19 @@
 
+#newWindow{
+  margin-left: 30%;
+}
 
+#newWindow[hidden],
+#log[hidden],
+#questionnaire[hidden] {
+  display: none;
+
+ #newWindow:hover{
+    transform: scale(1.02);
+    box-shadow: 12px 5px 5px rgba(0, 0, 0, 0.3);
+  }   
+
+}
 .progression {
   appearance: none;
   -webkit-appearance: none;
@@ -31,49 +45,54 @@
   font-size:x-large;
 }
 
-form label{
-  display: block;
-  padding:25px;
-  font-size: var(--size-body);
-  margin-top: 25px;
+form{
+  margin:25rem 0 15rem;
+
+  label{
+   display: block;
+   padding:25px;
+   font-size: var(--size-body);
+   margin-top: 25px;
+  }
+
+  input{
+   height: 60px;
+   margin-right: 20px;
+  }
+
+ .description{
+   height: 200px;
+  }
+
+  input,
+ .description{
+   width: 100%;
+   max-width: 1000px;
+   padding: 18px;
+   border-radius: var(--border-radius);
+   border: 1px solid;
+   font-size: var(--size-form);
+  }
+
+ input:active,
+ .description:active{
+   transform: scale(1.02);
+  }
+  
+  .fichier{
+
+  }
+
+ input[type="checkbox"],
+ input[type="radio"]{
+   width:20px;
+   height:20px; 
+   margin-right: 8px;
+   accent-color: var(--couleur-principale);
+   border-color: azure;
+  }
+
 }
-
-form input{
-  height: 60px;
-  margin-right: 20px;
-}
-
-form .description{
-  height: 200px;
-}
-
-form input,
-form .description{
-  width: 100%;
-  max-width: 1000px;
-  padding: 18px;
-  border-radius: var(--border-radius);
-  border: 2px solid black;
-  font-size: var(--size-form);
-}
-
-form input:active,
-form .description:active{
-  transform: scale(1.02);
-}
-
-form input[type="checkbox"],
-form input[type="radio"]{
- width:20px;
- height:20px; 
- margin-right: 8px;
- padding: 0;
- vertical-align: middle;
- accent-color: var(--couleur-principale);
- border-color: azure;
-}
-
-
    
 
 
@@ -90,10 +109,11 @@ progress{
   
     .separation__btn{
      display: flex;
-     justify-content: stretch;
-     gap: 24rem;
-
+     justify-content: space-around;
+     margin-top: 100px;
     }
+
+
   
     .btn__suivant,
     .btn__envoi{

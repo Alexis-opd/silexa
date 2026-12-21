@@ -26,13 +26,15 @@
     <label for="progress-bar">Étape 1 sur 6</label>
     <progress id="progress-bar" value="16.67" max="100" class="progression">100 %</progress> 
    </div>
-   
-   
   </header>
+  
+  
   <hr>
-  <main>
+  <main> 
+    <p id="log"></p>
+    <button id="newWindow">Démarrer le questionnaire </button>
     <section>
-        <form method= "post" action="https://formsubmit.co/bachotet.a@gmail.com" id="questionnaire"  > 
+        <form method= "post" action="https://formsubmit.co/bachotet.a@gmail.com" id="questionnaire" hidden>
          <input type="hidden" name="_subject" value="Nouvelle demaonde client - SIXELA">
          <input type="hidden" name="_template" value="table">
           <div class="etape" id="etape1">
@@ -103,13 +105,15 @@
               
               <h4>Avez-vous déjà les textes, images et vidéos nécessaires ?</h4>
                <label for="contenus-oui"><input type="radio" id="contenus-oui" name="contenus" value="oui"/>Oui (transférer)</label>
-            
+              
                <label for="contenus-non"><input type="radio" id="contenus-non" name="contenus" value="non"/>Non</label>
                
              <h4>Avez-vous des couleurs typographie ?</h4>
                <label for="couleurs-oui"><input type="radio" id="couleurs-oui" name="couleurs" value="oui"/>Oui (transférer)</label>
   
-               <label for="couleurs-non"><input type="radio" id="couleurs-non" name="couleurs" value="non"/>Non</label>  
+               <label for="couleurs-non"><input type="radio" id="couleurs-non" name="couleurs" value="non"/>Non</label>   
+               
+            <label for="lefichier">Joindre mes documents :</label><input  id="lefichier" name="monfichier" type="file" class="fichier">
            <div class="separation__btn">
               <button type="button" class="btn__precedent">Précédent</button>
               <button type="button" class="btn__suivant">Suivant →</button>
@@ -149,9 +153,10 @@
            <label for="precision-besoin-particulier">Autres précisions ou besoins particuliers</label>
            <textarea name="precision-besoin-particulier" id="precision-besoin-particulier" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>  
            
-           <label for="date">Dates souhaitée de mise en ligne</label>
-           <input type="date-en-ligne" id="date-en-ligne"  name="date-en-ligne"> 
+           <label for="date-en-ligne">Dates souhaitée de mise en ligne</label>
+           <input type="date" id="date-en-ligne"  name="date-en-ligne"> 
 
+          
            <div class="separation__btn">
              <button type="button"  class="btn__precedent">Précédent</button>
              <button id="envoyer" class="btn__envoi">Envoyer</button>
@@ -164,7 +169,7 @@
   </main>
   <hr>
    <footer>
-   <img src="image/logo.fonce.png" alt="logo " class="logo__footer">
+   <img src="image/logo.clair.png" alt="logo " class="logo__footer">
     <nav> 
       <a href="">©2026 Alexis Bachotet - Tous droits réservés</a>
       <a href="">• Mentions légales</a> 

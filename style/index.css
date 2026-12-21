@@ -2,18 +2,18 @@
 .accroche{
   border: 2px solid var(--couleur-clair);
   border-radius: var(--border-radius);
-  color: var(--couleur-texte-clair);
   height: auto;
   display: flex;
   flex-direction: column; 
   gap: 24px;
   padding: 64px 48px;
-  margin: 100px;
+  margin: 250px;
 }
 
 .accroche a{
   text-align: center;
   align-self: center;
+
 }
 
 /*Deuxième section liste et image */
@@ -32,13 +32,12 @@ hr{
   justify-content: space-around;
   align-items: center;
   padding:100px;
-  margin-top: 150px;
+  margin: 150px 0 350px;
 
   .liste_points{
      border: 2px solid var(--couleur-clair);
      border-radius: var(--border-radius);
      margin:32px;
-     text-align: center;
      padding:0  64px 32px;
    }
 
