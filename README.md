@@ -1,5 +1,5 @@
 # Sixela
-C'est un questionnaire client que j'utiliserais parcla suite pour la création de site web 
+Ceci est un questionnaire développé par css, html et javaScrpit ce questionnaire sera par la suite mon site et me permettra d'avoir les infos clients pour la conception de leurs sites
 
 ## Accéder au projet 
-https://alexis-opd.github.io/silexa/
+ https://alexis-opd.github.io/silexa/
