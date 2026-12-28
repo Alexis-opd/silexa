@@ -10,14 +10,13 @@
 
   /*Typographie*/
 
-  --size-h1: 3rem;
-  --size-h2: 2rem;
-  --size-h3: 1.5rem;
-  --size-h4: 1.2rem;
-  --size-texte-btn:1.5rem;
-  --size-body: 1.2rem;
-  --size-form: 1rem;
-
+  --size-h1: 3.5rem;        /* 56px, inchangé */
+  --size-h2: 3rem;        /* 48px, inchangé */
+  --size-h3: 2.5rem;          /* 40px */
+  --size-h4: 1.5rem;        /* 24px */
+  --size-texte-btn: 1rem;   /* 16px */
+  --size-body: 1.125rem;    /* 18px */
+  --size-form: 1rem;        /* 16px */
   /*Graisse*/
 
   --texte-gras: 700;
@@ -32,7 +31,6 @@
 --hauteur-texte:1.6;
 }
 
-/*Variable Queries*/
 
 
 

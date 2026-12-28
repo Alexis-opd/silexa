@@ -12,31 +12,30 @@
   <link href="style/breakpoint.css" rel="stylesheet">
   <script src="scrpit/script.js" defer></script>
   
-  <title>Silexa Developpeur Web</title>
+  <title>Silexa-Developpeur Web</title>
   <link rel="icon" href="image/logo.clair.png">
 </head>
 <body>
-<header class="hero">
-  <a href="index.html" class="retour-accueil">
-     <img src="image/logo.clair.png" class="logo" alt="Logo de l'entreprise"><strong>Accueil</strong>
-   </a>
+  <header class="hero">
+   <img src="image/logo.clair.png" class="logo" alt="Logo de l'entreprise">
    <div class="intro">
-    <h1>Créons votre site web</h1>
-    <p>Vos réponses me permettra de mieux comprendre vos besoins</p> 
-    <label for="progress-bar">Étape 1 sur 6</label>
-    <progress id="progress-bar" value="16.67" max="100" class="progression">100 %</progress> 
-   </div>
+    
+     <h1>Créons votre site web</h1>
+     <p>Vos réponses me permettra de mieux comprendre vos besoins</p> 
+     <label for="progress-bar">Étape 1 sur 6</label>
+     <progress id="progress-bar" value="16.67" max="100" class="progression">100 %</progress> 
+     <a href="index.html">Accueil</a>
+    </div>
   </header>
   
   
   <hr>
   <main> 
-    <p id="log"></p>
-    <button id="newWindow">Démarrer le questionnaire </button>
     <section>
-        <form method= "post" action="https://formsubmit.co/bachotet.a@gmail.com" id="questionnaire" hidden>
-         <input type="hidden" name="_subject" value="Nouvelle demaonde client - SIXELA">
-         <input type="hidden" name="_template" value="table">
+        <form method= "post" name="questionnaire" data-netlify="true" id="questionnaire">
+          <input type="hidden" name="form-name" value="Questionnaire-Client-Silexa">
+         <input type="hidden" name="redirect" value="/merci.html">
+         
           <div class="etape" id="etape1">
            <h2>Informations générales</h2>
 
@@ -46,100 +45,99 @@
            <input type="text" id="nom" name="nom">
 
            <label for="nom_entreprise">Nom de l'entreprise</label>
-           <input type="text" id="nom_entreprise" name="nom_entreprise"> 
+           <input type="text" id="nom_entreprise" name="nom_entreprise" required> 
 
-           <label for="email">Adresse mail de l'entreprise</label>
-           <input type="email" id="email" name="email" autocomplete="email">
+           <label for="email">Adresse email de l'entreprise</label>
+           <input type="email" id="email" name="email" autocomplete="email" required>
 
            <label for="phone">Téléphone</label>
-           <input type="tel" id="phone"  name="phone" autocomplete="tel"> 
-          <div >
-            <button type="button" class="btn__suivant">Suivant →</button>
+           <input type="tel" id="phone"  name="phone" autocomplete="tel" required> 
+         
+          <div>
+            <button type="button" class="button btn__suivant">Suivant →</button>
           </div>  
-            
-         </div>
+          </div>   
          <div class="etape" id="etape2" hidden>
            <h2>Votre entreprise</h2>
            
            <h3>Parlez-moi de votre activité</h3> 
            
              <label for="secteur-activite">Quel est votre secteur d'activité ?</label >
-             <input type="text" id="secteur-activite" name="secteur-activite" placeholder=" Ex : Artisan, ...">
+             <input type="text" id="secteur-activite" name="secteur-activite" placeholder=" Ex : Artisan, ..."  required>
 
              <label for="presentation_entreprise">Présentez votre entreprise</label>
              <textarea name="presentation_entreprise" id="presentation_entreprise" rows="5" cols="33" autocorrect="on"placeholder="Votre présentation ici..." class="description"></textarea>
-           
+          
            <div class="separation__btn">
-             <button type="button"  class="btn__precedent">Précédent</button>
-             <button type="button"  class="btn__suivant">Suivant →</button>
+             <button type="button"  class=" button btn__precedent">Précédent</button>
+             <button type="button"  class="button btn__suivant">Suivant →</button>
            </div>
          </div>
          <div class="etape" id="etape3" hidden>
            <h2>Objectifs du site</h2>
            <h3>Le but principal de votre site</h3> 
-             <label><input type="checkbox" name="activite"/>Présenter mon activité</label>
+             <label><input type="checkbox" name="activite" value="Présenter mon activité"/>Présenter mon activité</label>
              
-             <label><input type="checkbox" name="nouveaux_client" />Trouver de nouveaux clients</label>
+             <label><input type="checkbox" name="nouveaux_client" value="Trouver de nouveaux clients"/>Trouver de nouveaux clients</label>
              
-             <label><input type="checkbox" name="vente_produit"/>Vendre mes produits en ligne</label>
+             <label><input type="checkbox" name="vente_produit" value="Vendre mes produits en ligne"/>Vendre mes produits en ligne</label>
              
-             <label><input type="checkbox" name="prise_rdv"/>La prise de rendez-vous</label>
+             <label><input type="checkbox" name="prise_rdv" value="Prise de rendez-vous"/>La prise de rendez-vous</label>
 
              <label for="objectif">Autres objectifs :</label>
              <textarea name="objectif" id="objectif" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
 
             <div class="separation__btn">
-             <button type="button"  class="btn__precedent">Précédent</button>
-             <button type="button"  class="btn__suivant">Suivant →</button>
+             <button type="button"  class="button btn__precedent">Précédent</button>
+             <button type="button"  class="button btn__suivant">Suivant →</button>
            </div>
          </div>  
          <div class="etape" id="etape4" hidden>
            <h2>Design et identité visuelle</h2>
-           <p>Dans cette étape nous verrons la charte graphique tout ce qui concerne la mise en page</p>
+           <p>* Dans cette étape nous verrons la charte graphique tout ce qui concerne la mise en page</p>
 
            <h3>Définissons l'apparence de votre site</h3> 
+           <p>Si au moins une réponse est oui, vous pouvez les transmettre par mail</p>
              <h4>Avez-vous un logo ?</h4>
-               <label for="logo-oui"><input type="radio" id="logo-oui" name="logo" value="oui" />Oui (transférer)</label>
+               <label for="logo-oui"><input type="radio" id="logo-oui" name="logo" value="oui" />Oui</label>
               
                <label for="logo-non"><input type="radio" id="logo-non" name="logo" value="non"/>Non</label>
               
               <h4>Avez-vous déjà les textes, images et vidéos nécessaires ?</h4>
-               <label for="contenus-oui"><input type="radio" id="contenus-oui" name="contenus" value="oui"/>Oui (transférer)</label>
+               <label for="contenus-oui"><input type="radio" id="contenus-oui" name="contenus" value="oui"/>Oui</label>
               
                <label for="contenus-non"><input type="radio" id="contenus-non" name="contenus" value="non"/>Non</label>
                
              <h4>Avez-vous des couleurs typographie ?</h4>
-               <label for="couleurs-oui"><input type="radio" id="couleurs-oui" name="couleurs" value="oui"/>Oui (transférer)</label>
+               <label for="couleurs-oui"><input type="radio" id="couleurs-oui" name="couleurs" value="oui"/>Oui</label>
   
                <label for="couleurs-non"><input type="radio" id="couleurs-non" name="couleurs" value="non"/>Non</label>   
-               
-            <label for="lefichier">Joindre mes documents :</label><input  id="lefichier" name="monfichier" type="file" class="fichier">
-           <div class="separation__btn">
-              <button type="button" class="btn__precedent">Précédent</button>
-              <button type="button" class="btn__suivant">Suivant →</button>
+           <div class="separation__btn"> 
+              <button type="button" class="button btn__precedent">Précédent</button>
+              <button type="button" class="button btn__suivant">Suivant →</button>
            </div>
          </div>
          <div class="etape" id="etape5" hidden>
            <h2>Contenu du site</h2>
            <h3>Précisons les contenus à intégrer</h3>
              <h4>Quelles pages souahitez-vous ?</h4>
-               <label><input type="checkbox" name="page-accueil"/>Accueil</label>
+               <label><input type="checkbox" name="page-accueil" value="Accueil"/>Accueil</label>
 
-               <label><input type="checkbox" name="page-apropos"/>A propos</label>
+               <label><input type="checkbox" name="page-apropos" value="À propos"/>À propos</label>
 
-               <label><input type="checkbox" name="page-services"/>Services / Prestations</label>
+               <label><input type="checkbox" name="page-services" value="Services / Prestations"/>Services / Prestations</label>
 
-               <label><input type="checkbox" name="page-galerie"/>Galerie photo</label>
+               <label><input type="checkbox" name="page-galerie" value="Galerie photo"/>Galerie photo</label>
                
-               <label><input type="checkbox" name="page-tarifs"/>Tarifs</label>
+               <label><input type="checkbox" name="page-tarifs" value="Tarifs"/>Tarifs</label>
                
-               <label><input type="checkbox" name="page-contact"/>Contact</label>
+               <label><input type="checkbox" name="page-contact" value="Contact"/>Contact</label>
                
                <label for="autre-page">Autre page :</label>
                <textarea name="autre-page" id="autre-page" rows="5" cols="33" autocorrect="on"placeholder="Précisez..." class="description"></textarea>
            <div class="separation__btn">
-             <button type="button"  class="btn__precedent">Précédent</button>
-             <button type="button" class="btn__suivant">Suivant →</button>
+             <button type="button"  class="button btn__precedent">Précédent</button>
+             <button type="button" class="button btn__suivant">Suivant →</button>
            </div>
          </div> 
          <div class="etape" id="etape6" hidden>
@@ -158,14 +156,12 @@
 
           
            <div class="separation__btn">
-             <button type="button"  class="btn__precedent">Précédent</button>
-             <button id="envoyer" class="btn__envoi">Envoyer</button>
+             <button type="button"  class="button btn__precedent">Précédent</button>
+             <button type="submit" id="envoyer" class="button btn__envoi">Envoyer</button>
            </div>  
          </div>
-         
         </form> 
     </section>
-
   </main>
   <hr>
    <footer>

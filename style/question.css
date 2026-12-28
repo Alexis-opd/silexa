@@ -1,19 +1,15 @@
 
-#newWindow{
-  margin-left: 30%;
+/*Barre de progression*/
+progress{
+  display: block;
+  margin: 20px 0;
+  color: var(--couleur-btn);
+  block-size: 30px;
+  inline-size: 10em;
+  max-width: 1200px;
+  width: 100%;
 }
 
-#newWindow[hidden],
-#log[hidden],
-#questionnaire[hidden] {
-  display: none;
-
- #newWindow:hover{
-    transform: scale(1.02);
-    box-shadow: 12px 5px 5px rgba(0, 0, 0, 0.3);
-  }   
-
-}
 .progression {
   appearance: none;
   -webkit-appearance: none;
@@ -22,6 +18,7 @@
   border-radius: var(--border-radius);
   overflow: hidden;
 }
+
 .progression::-webkit-progress-bar {
  background-color: white;
 }
@@ -34,20 +31,10 @@
   background-color: var(--couleur-btn);
 }
 
-/*Logo retour à l'accueil*/
-.retour-accueil {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0;
-  text-decoration: none;
-  color: var(--couleur-texte-clair);
-  font-size:x-large;
-}
 
+/*Style du formulaire*/
 form{
-  margin:25rem 0 15rem;
-
+ margin: 24px;
   label{
    display: block;
    padding:25px;
@@ -57,7 +44,6 @@ form{
 
   input{
    height: 60px;
-   margin-right: 20px;
   }
 
  .description{
@@ -74,75 +60,70 @@ form{
    font-size: var(--size-form);
   }
 
- input:active,
- .description:active{
-   transform: scale(1.02);
+ input:focus,
+ .description:focus{
+   outline: 2px solid var(--couleur-btn);
+   outline-offset: 2px;
   }
   
-  .fichier{
-
-  }
-
+ 
  input[type="checkbox"],
  input[type="radio"]{
-   width:20px;
-   height:20px; 
+   width:25px;
+   height:25px; 
    margin-right: 8px;
    accent-color: var(--couleur-principale);
    border-color: azure;
   }
 
 }
-   
+  
 
+/*Style de joindre fichiers*/
+.fichier{
+  input{
+    border: none;
+    margin-top: 1rem;
+    height: auto;
+  }
 
-progress{
-    color: var(--couleur-btn);
-    block-size: 30px;
-    inline-size: 10em;
-    vertical-align: -0.2em;
-    width: 1200px;
+  #listeFichiers{
+    display:flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  input[type="file"]::file-selector-button{
+   font-weight: 700;
+    border: 2px solid;
+    background-color: transparent;
+    color: var(--couleur-texte-clair);
+    border-radius: 10px;
+    padding: 5px;
+  }
+
+  input::file-selector-button:hover{
+    animation-duration:2s ;
+    background-color:darkgreen;
+  }  
 }
 
 
 /*Style des boutons suivant et précédant*/
+.separation__btn{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 100px;
+}    
+
+.btn__suivant{
+  align-self: center;
+}
+.btn__precedent{
+  background-color:darkgrey;
+}
   
-    .separation__btn{
-     display: flex;
-     justify-content: space-around;
-     margin-top: 100px;
-    }
-
-
-  
-    .btn__suivant,
-    .btn__envoi{
-     background-color: var(--couleur-btn);
-    }
-
-    .btn__precedent{
-     background-color:darkgrey;
-    }
-
-
-
-  .btn__precedent,
-  .btn__suivant,
-  .btn__envoi{
-     width: 200px;
-     border: none;
-     padding: 16px 24px;
-     border-radius: var(--border-radius);
-     font-size: var(--size-texte-btn);
-     font-weight: var(--texte-gras);
-     text-decoration: none;
-     cursor: pointer;
-     transition: 0.3s ease;
-     margin: 150px 150px 150px;
-     color: var(--couleur-texte-clair);
-  }
-
-.btn__suivant:hover,
 .btn__precedent:hover,
 .btn__envoi:hover{
   text-decoration: underline;
@@ -152,4 +133,5 @@ progress{
   animation: 3s ease-in-out;
     
 }
+
 

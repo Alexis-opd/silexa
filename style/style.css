@@ -1,88 +1,98 @@
 *{
-    margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Fira Sans", sans-serif; 
 }
 
+
 /*style de la page*/
 body{
-  font-size: var(--size-body);
-  line-height: var(--hauteur-texte);
+  margin:32px;
   color: var(--couleur-texte-clair);
   background: repeating-linear-gradient(45deg, #3b527c 15%,#1f2e4a 30%);
+  
+
+  h1{
+   font-size: clamp(2.5rem, 5vw, 3.5rem);
+   font-weight: var(--texte-gras);
+   line-height: var(--hauteur-titre);
+  }
+
+
+  h2,
+  ul h2{
+   font-size: clamp(2rem, 3vw, 3rem);
+   font-weight: var(--texte-gras);
+   margin-bottom: 50px;
+   line-height: var(--hauteur-titre);
+  }
+
+
+  h3{
+   font-size: clamp(1.5rem, 2vw, 2.5rem);
+   font-weight: var(--texte-semi-gras);
+   line-height: var(--hauteur-texte);
+   margin-top: 36px;
+  }
+  
+  
+  h4{
+   font-size: var(--size-h4);
+   font-weight: var(--texte-normal);
+   font-style: italic;
+   margin-top: 18px;
+  }
+ 
+
+  p{
+   line-height: var(--hauteur-texte);
+   
+  }
+
+  img{
+   border-radius: var(--border-radius);
+   display: block;
+   max-width: 100%;
+   height: auto;
+   margin: auto;
+  } 
 
 }
-
-body h1{
-  font-size: var(--size-h1);
-  font-weight: var(--texte-gras);
-  line-height: var(--hauteur-titre);
-}
-
-body h2{
-  font-size: var(--size-h2);
-  font-weight: var(--texte-gras);
-  margin-bottom: 50px;
-  line-height: var(--hauteur-titre);
-}
-
-body h3{
-  font-size: var(--size-h3);
-  font-weight: var(--texte-semi-gras);
-  line-height: var(--hauteur-titre);
-  margin-top: 36px;
-}
-
-body h4{
-  font-size: var(--size-h4);
-  font-weight: var(--texte-normal);
-  font-style: italic;
-  margin-top: 18px;
-}
-
-body p{
-  line-height: var(--hauteur-texte);
-}
-
-body section{
-  margin:80px 50px;
-}
-
-body img{
-  border-radius: var(--border-radius);
-}
+ 
 
 /*style du header*/
 header{
   display: flex;
   flex-direction: row-reverse;
   justify-content:space-between;
-  padding:150px;
+  padding:42px 30px;
+  
+  header nav a{
+   text-decoration: none;
+  }
+
+
+  .intro{
+   display: flex;
+   flex-direction: column;
+   width: 65%;
+   gap: 50px;
+  }
+  
+  .intro a{
+   text-align: center;
+   align-items: center;
+   color: var(--couleur-texte-clair);
+   font-size:x-large;
+  }
+  
+  p{
+   font-weight: var(--texte-gras);
+  }
 }
 
-header nav a{
-  text-decoration: none;
-}
 
-header .intro{
-  display: flex;
-  flex-direction: column;
-  width: 65%;
-  gap: 50px;
-}
-
-header .intro a{
-  text-align: center;
-  align-self: center;
-  margin: 50px 250px 0;
-}
-
-header p{
-  font-weight: var(--texte-gras);
-  font-size: 2rem;
-}
-
+/*logo*/
 .logo{
   height: 200px;
   width: auto;
@@ -90,9 +100,10 @@ header p{
 
 
 /*fonctionnalité bouton*/
-
-.button,
-#newWindow {
+.button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 100%;
   max-width: 600px;
   background-color: var(--couleur-btn);
@@ -103,7 +114,6 @@ header p{
   font-weight: var(--texte-gras);
   text-decoration: none;
   cursor: pointer;
-  transition: 0.5s ease;
   transition: all 0.5s ease-out;
 }
 
@@ -112,64 +122,34 @@ header p{
   transform:scale3d(1.1,1.1,1.1);
   box-shadow: 12px 5px 5px;
   transition-timing-function: cubic-bezier(.21,.69,1,.99);
-
 }
 
 
-/*Section containeur*/
-.accroche{
-  border-radius: var(--border-radius);
-  color: var(--couleur-texte-clair);
-  height: auto;
-  display: flex;
-  flex-direction: column; 
-  padding: 100px 150px 100px;
-  margin: 100px;
-}
-
-.accroche a{
-  text-align: center;
-  align-self: center;
-  margin: 50px;
-}
-
-/*Deuxième section liste et image */
-ul{
-  margin:50px;
-}
-
-li{
-
-  padding:20px;
-  border-radius: var(--border-radius );
-  
-}
-
+/*Séparation de section*/
 hr{
-  margin-left:100px;
-  margin-right:100px;
-}
-
-.liste{
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  padding:50px;
+  margin: 42px;
 }
 
 
 /*mise en page footer*/
 footer{
   margin:50px;
+  
+  nav {
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   gap:20px;
+  }
+  
+  .logo__footer{
+   height: 100px;
+   width: auto;
+  }
 }
 
-footer nav {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap:20px;
-}
 
+/*Style des liens footer*/
 footer nav a{
   text-decoration: none;
   color: var(--couleur-texte-clair);
@@ -179,10 +159,7 @@ footer nav a:hover{
   text-decoration: underline;
 }
 
-footer .logo__footer{
-  height: 100px;
-  width: auto;
-}
+ 
 
 
 

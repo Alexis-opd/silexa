@@ -1,287 +1,340 @@
+@media (min-width: 1200px) {
+  .liste {
+    display: grid;
+    grid-template-columns: minmax(300px, 40%) minmax(0, 60%);
+    align-items: center;
+    gap: 64px;
+  }
+
+  .liste > img {
+    width: 100%;
+  }
+
+  .liste > div {
+    min-width: 0;
+  }
+
+  .liste ul {
+    margin: 32px 0;
+  }
+}
+/*
+@media (max-width: 1199px) {
+  .liste {
+    flex-direction: column;
+  }
+}
+
+*/
+
 /* Tablettes */
-@media (min-width: 769px) and (max-width: 1440px) {
+@media (min-width: 768px){
+ 
+ /*Style générale*/
+  br{
+    display: none;
+  }
+
+  .photo-centree{
+   display: block;
+   max-width: 100%;
+   height: auto;
+   margin: 40px auto;
+  }
+
+  .gif{
+    max-width: 220px;
+    margin: 24px auto;
+  }
+    
+  
+
+ /*Responsive header*/
   header {
     flex-direction: column;
     align-items: center;
-    gap: 3rem;
-    padding: 80px 40px;
+    padding: 80px 40px; 
+
+
+    .intro {
+     width: 100%;
+     gap: 2rem;
+     justify-content: flex-start;
+    }
+
+    .intro a {
+     font-size: 1.5rem;
+     text-decoration: none;
+    }
+
+    .intro a:hover{
+      text-decoration: underline;
+    }
+    
+    /*Barre de progression*/ 
+    progress {
+     width: 100%;
+     max-width: 1200px;
+     margin: 20px 10px 50px;
+    }
+  } 
+  
+ 
+  /*Responsive liste "Comment ça fonctionne?"*/
+  .liste {
+    flex-direction: column; 
+    margin: 0;
+    
+    & h2{
+      margin-top:  72px;
+    }
+   
+    .liste_points{
+     margin-top: 15px;
+     align-items: stretch;
+     min-width: 500px;
+    }
   }
 
-  header .intro {
+  .liste > img,
+  .liste > div {
     width: 100%;
-    gap: 2rem;
   }
 
-  header .intro a {
-    margin: 2rem 0 0;
-  }
 
-  header p{
-    font-size: 1.5rem;
+  /*Responsive div "lancer votre projet"*/
+  h2{
+    text-align: start;
+    margin-bottom:0;
   }
-
   .accroche{
-    margin: 25px;
+    padding: 48px 32px;
+    
+    .accroche .button{
+     width: 100%;
+     margin:16px 0;
+    }
   }
 
-  h1 {
-    font-size: 2rem;
+ /*Responsive formulaire*/
+  
+  form{
+  
+   label {
+     padding: 16px 0;
+     font-size: 1rem
+    }
+
+    input{
+     padding: 15px;
+     height: 40px;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"]{
+     width:20px;
+     height:20px; 
+     padding: 4;
+    }
+
+    h2{
+      margin-bottom: 10px;
+    }
   }
 
-  h2 {
-    font-size: 1.5rem;
-  }
-
-  h3 {
-    font-size: 1.2rem;
-  }
-
-  h4,
-  p {
-    font-size: 1.2rem;
-  }
-
+ /*Responsive logo haut de page et bas de page*/
   .logo {
     height: 150px;
   }
+ 
 
-  body section {
-    margin: 60px 32px;
+ /*Responsive style des boutons*/ 
+  .separation__btn{
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  
+  .btn__suivant,
+  .btn__envoi {
+   margin: 64px auto;
+   width: 100%;
+   
   }
 
-  .liste {
-    flex-direction: column; 
-    gap:25px;
-  }
-
-  .liste_points{
-    margin-top: 100px;
-    width: 100%;
-  }
+ 
 
 
-  .liste img {
-    width: 100%;
-    height: auto;
-  }
-
-  .accroche {
-    margin: 60px 32px;
-    padding: 48px 32px;
-  }
-
-  form{
-
-  }
-
-
-
+  /*Responsive bas de page*/
   footer {
     margin: 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
+     
+    nav {
+     flex-wrap: wrap;
+     gap: 10px 20px;
+    }
   }
-
-  footer nav {
-    flex-wrap: wrap;
-    gap: 10px 20px;
-  }
-
-  progress {
-    width: 100%;
-    max-width: 600px;
-    margin: 20px 10px 50px;
-  }
-
-  .separation__btn {
-    gap: 2rem;
-  }
-
-  .btn__precedent,
-  .btn__suivant,
-  .btn__envoi {
-    margin: 80px 25px;
-  }
+ 
 }
 
 /* Mobiles */
-@media (max-width: 768px) {
+@media (min-width: 300px) and (max-width: 767px){
 
-  /*QUERIES HEADER*/
+  
+  br{
+    display: none;
+  }
 
+  /*Responsive header*/
   header {
     flex-direction: column;
     align-items: center;
-    gap: 2rem;
-    padding: 40px 20px;
-    
-    h1 {
-     font-size: 2rem;
-    }
+    padding: 40px 20px; 
 
-   h2{
-     font-size: 1.2rem;
-    }
 
-    p{
-     font-size: 1rem;
-     max-width: 500px;
-    }
-
-   .intro {
+    .intro {
      width: 100%;
      gap: 1.5rem;
+     justify-content: flex-start;
     }
 
-   .intro a {
-     width: 80%;
-     margin: 1.5rem 0 0;
+    .intro a {
+     font-size: 1.5rem;
+     text-decoration: none;
     }
-  }
 
-
-  p,
-  header p,
-  header label{
-    font-size: 1rem;
-    text-align:match-parent;
-    text-wrap: initial;
-  }
-
-  /* QUERIES TAILLES */
-  h2 {
-    font-size: 1.1rem;
-    margin-bottom: 2rem;
-  }
-
-  h3 {
-    font-size:medium;
-    margin-top: 1.2rem;
-  }
-
-  h4{
-    font-size: 1rem;
-  }
-
-  .logo {
-    height: 100px;
-  }
-
-
-
-  .retour-accueil {
-    font-size: 1rem;
-  }
-
-  body section {
-    margin: 40px 20px;
-  }
-
-
-
-  /*Queries liste ordonnée */
-  .liste {
-    flex-direction: column;
-    gap: 2rem;
-    padding: 10px;
-  
-    img {
+    .intro a:hover{
+      text-decoration: underline;
+    }
+    
+    /*Barre de progression*/ 
+    progress {
      width: 100%;
+     max-width: 100%;
+     height: 16px;
+    }
+  
+  }
+
+  img{
+     display: block;
+     max-width: 100%;
      height: auto;
-    }
-
-    ul {
-     margin: 0;
-    }
-
-    li {
-     margin: 0;
-     width: 100%;
-     padding: 0;
-    }
-
-    li h2,
-    li h3{
-     font-size: 1.1rem;
-     padding-bottom: 10px;
-     text-align: start;
-    }
-
-    p{
-      font-size: 0.8rem;
-      text-align: start;
-    }
-
+     margin: 40px auto;
   }
 
 
-  hr {
-    margin: 100px 20px;
+  /*Responsive liste "Comment ça fonctionne?"*/
+  ul{
+   display: flex;
+   gap: 100px;
+   margin:25px;
+   overflow-x: auto;
+   scroll-behavior:contain ;
+   scroll-snap-type: x mandatory ;
+
+   /*Masquer barre de défilement*/
+   scroll-behavior: none;
+   -ms-overflow-style: none;
   }
 
-  #newWindow{
-    width: 50%;
-    font-size: small;
+  ul::-webkit-scrollbar{
+    display: none;
   }
-
-  .button{
-    width: 80%;
-    padding: 8px 12px;
-    font-size: 1.1rem;
   
+  li{
+    width: 100%;
+    list-style-type: none;
+    flex: 0 0 100%;
+    height:300px;
+    align-content: center;
+    scroll-snap-align: start;
+    text-align: center;
+    padding: 24px;
   }
 
-
- 
-
-
-  /*Queries footer*/
-  footer {
+ .liste {
     display: flex;
     flex-direction: column;
-    align-items: center;
   }
 
-  footer nav {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-  }
-
-
-  progress {
+  .liste > img,
+  .liste > div {
     width: 100%;
-    max-width:600px;
-    height: 16px;
   }
 
-
-  /*Queries lancer votre projet*/
-  .accroche{
-    margin: 40px 20px;
-    padding: 32px 20px;
+    
+  /*Bouton défilement*/
+  ul{
+    scroll-marker-group:after;
   }
 
-  .accroche .button{
-    width: 80%;
-    margin: 8px 8px 0;
+  ul::scroll-marker-group{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
   }
-
-  /*Queries questionnaire*/
-
- form{
-    margin:20rem 0 20rem;
+    
+  li::scroll-marker{
   
+    width: 8px;
+    height: 8px;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    content: "";
+  }
+
+  li::scroll-marker:target-current{
+    background-color: var(--couleur-btn);
+  }
+
+
+ /*Responsive div "lancer votre projet"*/
+ .accroche{
+    margin: 8px 16px;
+    padding: 40px 16px;
+    
+    
+    .button{
+      width: 100%;
+      margin: 8px 8px 0;
+    }
+  }
+
+
+ /*Responsive logo*/
+ .logo {
+    height: 80px;
+  }
+
+ /*ligne d'espacement*/
+  hr {
+    margin: 42px 24px;
+  }
+
+
+ /*Queries questionnaire*/
+ form{
+  margin: 0;
    label {
      padding: 12px 0;
-     font-size: medium;
+     font-size: 1rem;
     }
 
     input{
      padding: 18px;
-     height: 48px;
+     height: 44px;
+     font-size: 1rem;
     }
+
+
+   p{
+    font-style: italic;
+   }
 
     input[type="checkbox"],
     input[type="radio"]{
@@ -291,18 +344,51 @@
     }
   }
 
+
   /*Queries bouton*/
+  .button{
+    width: 80%;
+    padding: 8px 12px;
+    font-size: 1rem;
+  
+  }
 
   .separation__btn {
     flex-direction: column;
-    align-items: stretch;
-    margin: 4px;
+    margin: 32px;
   }
-  
+
   .btn__precedent,
   .btn__suivant,
   .btn__envoi {
-    width: 80%;
-    margin: 100px 35px 0;
+    width: 100%;
+    margin: 24px 0;
+    font-size: medium;
+  }
+
+  /*Responsive page merci*/
+  .page__merci{
+    h1{
+      font-size: 1.5em;
+    }
+
+    h2{
+      font-size: 1em;
+    }
+  }
+  
+
+  /*Queries bas de page*/
+  footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
   }
 }
